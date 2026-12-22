@@ -42,7 +42,7 @@ Participantes actuales (19):
 
 | Fecha | Nombres |
 |---|---|
-| 21 dic | Rafael |
+| 22 dic | Rafael |
 | 24 dic | Sandra, Jesús |
 | 27 dic | Adriana |
 | 28 dic | Raquel G., Jorge |
